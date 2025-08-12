@@ -1,0 +1,14 @@
+body{
+    #cinza{
+        color: gray
+    }
+
+    .alerta{
+        color: red
+    }
+
+    #importante{
+        background-color: lightgray;
+        color:black
+    }
+}

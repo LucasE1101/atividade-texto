@@ -1,0 +1,11 @@
+p{
+    color: gray;
+}
+
+.cor-paragrafo-classe{
+    color: aqua;
+}
+
+#cor-paragrafo-id{
+    color: darkorange;
+}
